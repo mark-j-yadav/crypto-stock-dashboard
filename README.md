@@ -71,7 +71,7 @@ project-root/
 ### 1️⃣ Clone Repository
 
 ```
-git clone https://github.com/your-username/crypto-stock-dashboard.git
+git clone https://github.com/mark-j-yadav/crypto-stock-dashboard.git
 cd crypto-stock-dashboard
 ```
 
