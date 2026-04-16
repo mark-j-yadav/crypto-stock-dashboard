@@ -1,0 +1,75 @@
+# ===============================
+# 🔒 ENV FILES (VERY IMPORTANT)
+# ===============================
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# ===============================
+# 📦 NODE MODULES
+# ===============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===============================
+# 🏗️ BUILD FILES (React / Vite)
+# ===============================
+dist/
+build/
+.vite/
+
+# ===============================
+# 🧠 CACHE FILES
+# ===============================
+.cache/
+.parcel-cache/
+.eslintcache
+
+# ===============================
+# 🖥️ SYSTEM FILES
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# 📝 LOG FILES
+# ===============================
+logs/
+*.log
+
+# ===============================
+# 🐍 PYTHON (if using scraper)
+# ===============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+
+# ===============================
+# 🐳 DOCKER (optional)
+# ===============================
+.dockerignore
+
+# ===============================
+# 🔧 IDE / EDITOR
+# ===============================
+.vscode/
+.idea/
+
+# ===============================
+# 🗄️ DATABASE (if local files)
+# ===============================
+*.sqlite
+*.db
+
+# ===============================
+# 🔐 SECRET FILES
+# ===============================
+secrets.json
